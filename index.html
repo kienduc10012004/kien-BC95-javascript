@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DOM</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="bg-gray-100 p-6">
+    <div class="mx-auto max-w-3xl bg-white rounded-lg p-6">
+      <h1 class="text-center text-green-500 text-2xl mb-4">DOM exercise</h1>
+
+      <!-- Bài 1:  getElementById + InnerText -->
+       <div class="bg-blue-200 rounded-lg">
+        <h1 class="font-bold text-indigo-500 mb-2">Bài 1: getElementById + InnerText</h1>
+        <p id="text-result" class="bg-gray-300 p-3 rounded mb-2">Đây là nơi chứa text</p>
+        <button id="btn-result" class="bg-orange-400 text-white px-3 py-2 rounded-md">click</button>
+      </div>
+    
+
+      <!-- Bài 2: giả lập flow login -->
+      <div class="bg-blue-200 rounded-lg mt-6 p-4">
+        <div class="">
+          <label for="" class="block text-sm font-medium mb-1">Username: </label>
+          <input
+          type="text" 
+          name="" 
+          id="input-username"
+          placeholder="Nhập username"
+          class="w-full border border-gray-600 rounded p-3"         
+          >
+          <!-- Thẻ p để hiển thị lỗi nếu có -->
+          <!-- <p id="result" class=" bg-red-200 text-white p-3 rounder-lg mt-1"></p> -->
+        </div>
+
+        <div class="">
+          <label for="" class="block text-sm font-medium mb-1">Password: </label>
+          <input
+          type="password" 
+          name="" 
+          id="input-password"
+          placeholder="Nhập password"
+          class="w-full border border-gray-600 rounded p-3"         
+          >
+          <!-- Thẻ p để hiển thị lỗi nếu có -->
+          <p id="result" class="bg-red-200 text-white p-3 rounder-lg mt-1"></p>
+        </div>
+
+        <button id="btn-login" class="bg-blue-500 text-white p-2 rounded-lg mt-2">Loign</button>
+      </div>
+
+      <!-- Bài 4 -->
+       <div class="bg-blue-200 rounded-lg mt-6 p-4">
+        <div class="">
+          <label for="" class="block text-sm font-medium mb-1">Chiều dài: </label>
+          <input
+          type="text" 
+          name="" 
+          id="input-dai"
+          placeholder="Nhập chiều dài"
+          class="w-full border border-gray-600 rounded p-3"         
+          >
+          <!-- Thẻ p để hiển thị lỗi nếu có -->
+          <!-- <p id="result" class=" bg-red-200 text-white p-3 rounder-lg mt-1"></p> -->
+        </div>
+
+        <div class="">
+          <label for="" class="block text-sm font-medium mb-1">Chiều rộng: </label>
+          <input
+          type="text" 
+          name="" 
+          id="input-rong"
+          placeholder="Nhập Chiều rộng"
+          class="w-full border border-gray-600 rounded p-3"         
+          >
+          <!-- Thẻ p để hiển thị lỗi nếu có -->
+          <p id="result1" class="bg-red-200 text-white p-3 rounder-lg mt-1"></p>
+        </div>
+
+        <button id="btn-tinh" class="bg-blue-500 text-white p-2 rounded-lg mt-2">Tính</button>
+      </div>
+
+      <div class="bg-blue-200 rounded-lg mt-6 p-4">
+        <div class="">
+          <label for="" class="block text-sm font-medium mb-1">Nhập số có 2 chữ số</label>
+          <input
+          type="text" 
+          name="" 
+          id="input-so"
+          placeholder="Nhập số có 2 chữ số"
+          class="w-full border border-gray-600 rounded p-3"         
+          >
+          <!-- Thẻ p để hiển thị lỗi nếu có -->
+          <p id="result2" class="bg-red-200 text-white p-3 rounder-lg mt-1"></p>
+        </div>
+
+        <button id="btn-cong" class="bg-blue-500 text-white p-2 rounded-lg mt-2">Tính 1</button>
+
+      <!-- Bai 5: -->
+       
+       
+    </div>
+    <!-- Thứ tự import các file js -->
+     <!-- Những file js ở cuối sẽ được ưu tiên nhất -->
+      <!-- VD: để các file js của thư viện lên đầu, các file js của cá nhân sẽ để cuối -->
+    <script src="./JS/main.js"></script>
+    <script src="./JS/Bai2.js"></script>
+    <script src="./JS/Bai4.js"></script>
+    <script src="./JS/if-else.js"></script>
+  </body>
+</html>
